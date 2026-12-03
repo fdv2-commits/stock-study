@@ -78,7 +78,11 @@ Streamlit Cloud에 배포하는 방법은 [DEPLOY.md](DEPLOY.md)를 보세요.
 }
 ```
 - `id`: 겹치지 않는 이름
-- `category`: basic(기초 용어) / chart(캔들·차트) / indicator(기술적 지표) / valuation(가치평가) / risk(리스크 관리) / market(시장 제도)
+- `category`: config.py의 `CATEGORIES`에 있는 이름
+  - basic(기초 용어), valuation(가치평가), risk(리스크 관리), market(시장 제도)
+  - 기술적 분석은 책 '차트의 기술'(김정환, 이레미디어) 공개 목차의 단원 순서: ta_basics(1부 개요), sr(2부 차트·지지·저항), trend(3부 추세), ma(4부 이동평균선), reversal(5부 반전 패턴), continuation(6부 지속 패턴·갭), candle(7부 캔들), indicators(8부 보조지표), theory(9·10부 다우·엘리어트·일목), psychology(11·12부 투자심리·시장 간 분석)
+  - 책 본문은 쓰지 않았고, 설명과 문제는 직접 작성했습니다
+  - 문제의 category는 연결된 개념(`concept`)의 분류와 같게 맞춥니다
 - `level`: 1 기초 / 2 중급 / 3 심화
 - `concept`: 연결할 개념 카드의 id
 - `answer`: 정답 보기 번호 (**1부터** 셉니다)

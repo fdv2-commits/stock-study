@@ -79,4 +79,4 @@ def test_분류별_통계():
     stats = prog.category_stats(p, questions)
     assert stats["basic"] == {"answered": 2, "correct": 1, "rate": 50.0}
     assert stats["risk"]["rate"] == 100.0
-    assert stats["chart"]["answered"] == 0
+    assert stats["trend"]["answered"] == 0
